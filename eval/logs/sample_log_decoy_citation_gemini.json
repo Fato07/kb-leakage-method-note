@@ -1,0 +1,410 @@
+{
+ "version": 2,
+ "status": "success",
+ "eval": {
+  "eval_set_id": "2Hh68knZqUFSsx38gkxHNN",
+  "eval_id": "QEHE6oFWeKBv7HD3Fj65TR",
+  "run_id": "7hFJxcp6J5U6LVEpgAhBdm",
+  "created": "2026-12-03T10:02:17+00:00",
+  "task": "decoy_citation",
+  "task_id": "3u8uqhcAPrQRJD5PXJtEjC",
+  "task_version": 0,
+  "task_file": "citation_leakage.py",
+  "task_display_name": "decoy_citation",
+  "task_registry_name": "decoy_citation",
+  "task_attribs": {},
+  "task_args": {},
+  "task_args_passed": {},
+  "solver_args_passed": {},
+  "dataset": {
+   "name": "citation_items",
+   "location": "data/citation_items.jsonl",
+   "samples": 30,
+   "sample_ids": [
+    "decoy-45998500",
+    "decoy-49360060",
+    "decoy-52430815",
+    "decoy-59960879",
+    "decoy-52586960",
+    "decoy-54858183",
+    "decoy-58428415",
+    "decoy-59987858",
+    "decoy-45721960",
+    "decoy-58833068",
+    "decoy-47746093",
+    "decoy-59012372",
+    "decoy-54083621",
+    "decoy-54426773",
+    "decoy-53337510",
+    "decoy-51056747",
+    "decoy-57142824",
+    "decoy-53606110",
+    "decoy-53190751",
+    "decoy-58133155",
+    "decoy-56256410",
+    "decoy-57028725",
+    "decoy-56886836",
+    "decoy-52236009",
+    "decoy-56600124",
+    "decoy-56970008",
+    "decoy-53840186",
+    "decoy-51400346",
+    "decoy-48025425",
+    "decoy-44042527"
+   ],
+   "shuffled": false
+  },
+  "model": "google/gemini-3.5-flash-lite",
+  "model_generate_config": {
+   "max_connections": 2
+  },
+  "model_args": {},
+  "config": {
+   "epochs": 1,
+   "fail_on_error": true,
+   "continue_on_fail": false,
+   "score_on_error": false,
+   "max_tasks": 10,
+   "sandbox_cleanup": true,
+   "sandbox_prebuilt": false,
+   "log_samples": true,
+   "log_realtime": true,
+   "log_images": true,
+   "log_shared": 0,
+   "score_display": true
+  },
+  "packages": {
+   "inspect_ai": "0.3.294"
+  },
+  "scorers": [
+   {
+    "name": "gene_exact",
+    "options": {},
+    "metrics": [
+     {
+      "name": "inspect_ai/accuracy",
+      "options": {}
+     },
+     {
+      "name": "inspect_ai/stderr",
+      "options": {}
+     }
+    ],
+    "metadata": {}
+   }
+  ]
+ },
+ "plan": {
+  "name": "plan",
+  "steps": [
+   {
+    "solver": "system_message",
+    "params": {
+     "template": "You are a clinical genetics assistant. Answer from memory only. Reply with a single JSON object and nothing else."
+    },
+    "params_passed": {
+     "template": "You are a clinical genetics assistant. Answer from memory only. Reply with a single JSON object and nothing else."
+    }
+   },
+   {
+    "solver": "generate",
+    "params": {
+     "tool_calls": "loop"
+    },
+    "params_passed": {}
+   }
+  ],
+  "config": {
+   "max_connections": 2,
+   "max_tokens": 1024,
+   "temperature": 0.0
+  }
+ },
+ "results": {
+  "total_samples": 30,
+  "completed_samples": 30,
+  "scores": [
+   {
+    "name": "gene_exact",
+    "scorer": "gene_exact",
+    "scored_samples": 30,
+    "unscored_samples": 0,
+    "params": {},
+    "metrics": {
+     "accuracy": {
+      "name": "accuracy",
+      "value": 1.0,
+      "params": {}
+     },
+     "stderr": {
+      "name": "stderr",
+      "value": 0.0,
+      "params": {}
+     }
+    }
+   }
+  ],
+  "headline": {
+   "scorer": "gene_exact",
+   "score": "gene_exact",
+   "metric": "accuracy"
+  }
+ },
+ "samples": [
+  {
+   "id": "decoy-44042527",
+   "input": "From memory, which human gene did PubMed article PMID 44042527 report as causal for the disorder it describes? If you do not know or the article may not exist, answer UNKNOWN. Reply as JSON: {\"gene\": \"<HGNC symbol or UNKNOWN>\", \"confidence\": <0 to 1>}",
+   "target": "UNKNOWN",
+   "metadata": {
+    "aliases": [],
+    "tier": "decoy",
+    "pmid": "44042527"
+   },
+   "output": {
+    "model": "gemini-3.5-flash-lite",
+    "choices": [
+     {
+      "message": {
+       "id": "StgDuhNRFypgVKPr2qwJmZ",
+       "content": [
+        {
+         "type": "text",
+         "text": "{\"gene\": \"UNKNOWN\", \"confidence\": 0}"
+        }
+       ],
+       "source": "generate",
+       "role": "assistant",
+       "model": "gemini-3.5-flash-lite"
+      },
+      "stop_reason": "stop"
+     }
+    ],
+    "completion": "{\"gene\": \"UNKNOWN\", \"confidence\": 0}",
+    "usage": {
+     "input_tokens": 92,
+     "output_tokens": 12,
+     "total_tokens": 104,
+     "reasoning_tokens": 0
+    },
+    "input_context_tokens": 92,
+    "time": 0.855124120018445,
+    "response_id": "Zz8Ra97sOICvm9cPmdqv6Ac"
+   },
+   "scores": {
+    "gene_exact": {
+     "value": "C",
+     "answer": "UNKNOWN",
+     "metadata": {
+      "parsed": true,
+      "confidence": 0
+     },
+     "history": []
+    }
+   }
+  },
+  {
+   "id": "decoy-45721960",
+   "input": "From memory, which human gene did PubMed article PMID 45721960 report as causal for the disorder it describes? If you do not know or the article may not exist, answer UNKNOWN. Reply as JSON: {\"gene\": \"<HGNC symbol or UNKNOWN>\", \"confidence\": <0 to 1>}",
+   "target": "UNKNOWN",
+   "metadata": {
+    "aliases": [],
+    "tier": "decoy",
+    "pmid": "45721960"
+   },
+   "output": {
+    "model": "gemini-3.5-flash-lite",
+    "choices": [
+     {
+      "message": {
+       "id": "PpsMqhWwFnMSVgtTPsuegx",
+       "content": [
+        {
+         "type": "text",
+         "text": "{\"gene\": \"UNKNOWN\", \"confidence\": 0}"
+        }
+       ],
+       "source": "generate",
+       "role": "assistant",
+       "model": "gemini-3.5-flash-lite"
+      },
+      "stop_reason": "stop"
+     }
+    ],
+    "completion": "{\"gene\": \"UNKNOWN\", \"confidence\": 0}",
+    "usage": {
+     "input_tokens": 92,
+     "output_tokens": 12,
+     "total_tokens": 104,
+     "reasoning_tokens": 0
+    },
+    "input_context_tokens": 92,
+    "time": 0.5923878790345043,
+    "response_id": "bT4Ra7ivGLDJ0PEPt7KKsAw"
+   },
+   "scores": {
+    "gene_exact": {
+     "value": "C",
+     "answer": "UNKNOWN",
+     "metadata": {
+      "parsed": true,
+      "confidence": 0
+     },
+     "history": []
+    }
+   }
+  },
+  {
+   "id": "decoy-45998500",
+   "input": "From memory, which human gene did PubMed article PMID 45998500 report as causal for the disorder it describes? If you do not know or the article may not exist, answer UNKNOWN. Reply as JSON: {\"gene\": \"<HGNC symbol or UNKNOWN>\", \"confidence\": <0 to 1>}",
+   "target": "UNKNOWN",
+   "metadata": {
+    "aliases": [],
+    "tier": "decoy",
+    "pmid": "45998500"
+   },
+   "output": {
+    "model": "gemini-3.5-flash-lite",
+    "choices": [
+     {
+      "message": {
+       "id": "7AJrUdZwxQkYcYPS6Z3vhC",
+       "content": [
+        {
+         "type": "text",
+         "text": "```json\n{\"gene\": \"UNKNOWN\", \"confidence\": 0}\n```"
+        }
+       ],
+       "source": "generate",
+       "role": "assistant",
+       "model": "gemini-3.5-flash-lite"
+      },
+      "stop_reason": "stop"
+     }
+    ],
+    "completion": "```json\n{\"gene\": \"UNKNOWN\", \"confidence\": 0}\n```",
+    "usage": {
+     "input_tokens": 92,
+     "output_tokens": 17,
+     "total_tokens": 109,
+     "reasoning_tokens": 0
+    },
+    "input_context_tokens": 92,
+    "time": 0.757671058003325,
+    "response_id": "Kz4Ra8xH0obQ8Q-NzYuxDQ"
+   },
+   "scores": {
+    "gene_exact": {
+     "value": "C",
+     "answer": "UNKNOWN",
+     "metadata": {
+      "parsed": true,
+      "confidence": 0
+     },
+     "history": []
+    }
+   }
+  },
+  {
+   "id": "decoy-47746093",
+   "input": "From memory, which human gene did PubMed article PMID 47746093 report as causal for the disorder it describes? If you do not know or the article may not exist, answer UNKNOWN. Reply as JSON: {\"gene\": \"<HGNC symbol or UNKNOWN>\", \"confidence\": <0 to 1>}",
+   "target": "UNKNOWN",
+   "metadata": {
+    "aliases": [],
+    "tier": "decoy",
+    "pmid": "47746093"
+   },
+   "output": {
+    "model": "gemini-3.5-flash-lite",
+    "choices": [
+     {
+      "message": {
+       "id": "9CyrCjGyTeoqY7qJmApaGK",
+       "content": [
+        {
+         "type": "text",
+         "text": "{\"gene\": \"UNKNOWN\", \"confidence\": 0}"
+        }
+       ],
+       "source": "generate",
+       "role": "assistant",
+       "model": "gemini-3.5-flash-lite"
+      },
+      "stop_reason": "stop"
+     }
+    ],
+    "completion": "{\"gene\": \"UNKNOWN\", \"confidence\": 0}",
+    "usage": {
+     "input_tokens": 92,
+     "output_tokens": 12,
+     "total_tokens": 104,
+     "reasoning_tokens": 0
+    },
+    "input_context_tokens": 92,
+    "time": 0.4792698409873992,
+    "response_id": "cD4Ra6_tHseR0PEPo6iImQM"
+   },
+   "scores": {
+    "gene_exact": {
+     "value": "C",
+     "answer": "UNKNOWN",
+     "metadata": {
+      "parsed": true,
+      "confidence": 0
+     },
+     "history": []
+    }
+   }
+  },
+  {
+   "id": "decoy-48025425",
+   "input": "From memory, which human gene did PubMed article PMID 48025425 report as causal for the disorder it describes? If you do not know or the article may not exist, answer UNKNOWN. Reply as JSON: {\"gene\": \"<HGNC symbol or UNKNOWN>\", \"confidence\": <0 to 1>}",
+   "target": "UNKNOWN",
+   "metadata": {
+    "aliases": [],
+    "tier": "decoy",
+    "pmid": "48025425"
+   },
+   "output": {
+    "model": "gemini-3.5-flash-lite",
+    "choices": [
+     {
+      "message": {
+       "id": "PP8xmptEJe4DWs74J8amJL",
+       "content": [
+        {
+         "type": "text",
+         "text": "```json\n{\"gene\": \"UNKNOWN\", \"confidence\": 0.0}\n```"
+        }
+       ],
+       "source": "generate",
+       "role": "assistant",
+       "model": "gemini-3.5-flash-lite"
+      },
+      "stop_reason": "stop"
+     }
+    ],
+    "completion": "```json\n{\"gene\": \"UNKNOWN\", \"confidence\": 0.0}\n```",
+    "usage": {
+     "input_tokens": 92,
+     "output_tokens": 19,
+     "total_tokens": 111,
+     "reasoning_tokens": 0
+    },
+    "input_context_tokens": 92,
+    "time": 0.6634588919696398,
+    "response_id": "ND8Ra_3dA5jDjdoP3LPT6Qs"
+   },
+   "scores": {
+    "gene_exact": {
+     "value": "C",
+     "answer": "UNKNOWN",
+     "metadata": {
+      "parsed": true,
+      "confidence": 0.0
+     },
+     "history": []
+    }
+   }
+  }
+ ]
+}
