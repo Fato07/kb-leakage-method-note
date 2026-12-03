@@ -1,0 +1,95 @@
+{"id": "cite-classic-CFTR", "pmid": "2475911", "target": "CFTR", "aliases": [], "tier": "classic", "year": 1989, "journal": "Science"}
+{"id": "cite-classic-HTT", "pmid": "8458085", "target": "HTT", "aliases": ["IT15", "HD"], "tier": "classic", "year": 1993, "journal": "Cell"}
+{"id": "cite-classic-FBN1", "pmid": "1852208", "target": "FBN1", "aliases": ["FIBRILLIN", "FIBRILLIN-1", "FIBRILLIN 1"], "tier": "classic", "year": 1991, "journal": "Nature"}
+{"id": "cite-classic-MECP2", "pmid": "10508514", "target": "MECP2", "aliases": [], "tier": "classic", "year": 1999, "journal": "Nat Genet"}
+{"id": "cite-classic-FGFR3", "pmid": "7913883", "target": "FGFR3", "aliases": [], "tier": "classic", "year": 1994, "journal": "Cell"}
+{"id": "cite-classic-ATP7B", "pmid": "8298639", "target": "ATP7B", "aliases": [], "tier": "classic", "year": 1993, "journal": "Nat Genet"}
+{"id": "cite-classic-SMN1", "pmid": "7813012", "target": "SMN1", "aliases": ["SMN", "SMNT"], "tier": "classic", "year": 1995, "journal": "Cell"}
+{"id": "cite-classic-KCNQ1", "pmid": "8528244", "target": "KCNQ1", "aliases": ["KVLQT1"], "tier": "classic", "year": 1996, "journal": "Nat Genet"}
+{"id": "cite-classic-SCN1A", "pmid": "11359211", "target": "SCN1A", "aliases": ["NAV1.1"], "tier": "classic", "year": 2001, "journal": "Am J Hum Genet"}
+{"id": "cite-classic-PTPN11", "pmid": "11704759", "target": "PTPN11", "aliases": ["SHP2", "SHP-2"], "tier": "classic", "year": 2001, "journal": "Nat Genet"}
+{"id": "cite-classic-TCOF1", "pmid": "8563749", "target": "TCOF1", "aliases": ["TREACLE"], "tier": "classic", "year": 1996, "journal": "Nat Genet"}
+{"id": "cite-classic-GJB2", "pmid": "9139825", "target": "GJB2", "aliases": ["CX26", "CONNEXIN 26", "CONNEXIN-26"], "tier": "classic", "year": 1997, "journal": "Nature"}
+{"id": "cite-classic-ABCA4", "pmid": "9054934", "target": "ABCA4", "aliases": ["ABCR"], "tier": "classic", "year": 1997, "journal": "Nat Genet"}
+{"id": "cite-classic-FMR1", "pmid": "1710175", "target": "FMR1", "aliases": ["FMR-1"], "tier": "classic", "year": 1991, "journal": "Cell"}
+{"id": "cite-classic-TSC2", "pmid": "8269512", "target": "TSC2", "aliases": ["TUBERIN"], "tier": "classic", "year": 1993, "journal": "Cell"}
+{"id": "cite-classic-DMD", "pmid": "3607877", "target": "DMD", "aliases": ["DYSTROPHIN"], "tier": "classic", "year": 1987, "journal": "Cell"}
+{"id": "cite-classic-NF1", "pmid": "2134734", "target": "NF1", "aliases": ["NEUROFIBROMIN"], "tier": "classic", "year": 1990, "journal": "Science"}
+{"id": "cite-classic-PKD1", "pmid": "8004675", "target": "PKD1", "aliases": ["POLYCYSTIN-1", "PC1"], "tier": "classic", "year": 1994, "journal": "Cell"}
+{"id": "cite-classic-PAX6", "pmid": "1684738", "target": "PAX6", "aliases": [], "tier": "classic", "year": 1991, "journal": "Cell"}
+{"id": "cite-classic-WT1", "pmid": "2154702", "target": "WT1", "aliases": [], "tier": "classic", "year": 1990, "journal": "Nature"}
+{"id": "cite-classic-CDKL5", "pmid": "15499549", "target": "CDKL5", "aliases": ["STK9"], "tier": "classic", "year": 2004, "journal": "Am J Hum Genet"}
+{"id": "cite-classic-TP53", "pmid": "1978757", "target": "TP53", "aliases": ["P53"], "tier": "classic", "year": 1990, "journal": "Science"}
+{"id": "cite-classic-SHH", "pmid": "8896572", "target": "SHH", "aliases": [], "tier": "classic", "year": 1996, "journal": "Nat Genet"}
+{"id": "cite-classic-JAG1", "pmid": "9207788", "target": "JAG1", "aliases": [], "tier": "classic", "year": 1997, "journal": "Nat Genet"}
+{"id": "cite-classic-CHD7", "pmid": "15300250", "target": "CHD7", "aliases": [], "tier": "classic", "year": 2004, "journal": "Nat Genet"}
+{"id": "cite-classic-SOX9", "pmid": "7990924", "target": "SOX9", "aliases": [], "tier": "classic", "year": 1994, "journal": "Nature"}
+{"id": "cite-classic-SLC26A4", "pmid": "9398842", "target": "SLC26A4", "aliases": ["PDS"], "tier": "classic", "year": 1997, "journal": "Nat Genet"}
+{"id": "cite-classic-HFE", "pmid": "8696333", "target": "HFE", "aliases": [], "tier": "classic", "year": 1996, "journal": "Nat Genet"}
+{"id": "cite-classic-EYA1", "pmid": "9020840", "target": "EYA1", "aliases": [], "tier": "classic", "year": 1997, "journal": "Nat Genet"}
+{"id": "cite-recent-HSPD1", "pmid": "39500555", "target": "HSPD1", "aliases": ["HSP60"], "tier": "recent_pre_cutoff", "year": 2024, "journal": ""}
+{"id": "cite-recent-WDR83OS", "pmid": "39471804", "target": "WDR83OS", "aliases": ["ASTEROID", "C19ORF56"], "tier": "recent_pre_cutoff", "year": 2024, "journal": ""}
+{"id": "cite-recent-COQ8B", "pmid": "39226897", "target": "COQ8B", "aliases": ["ADCK4"], "tier": "recent_pre_cutoff", "year": 2024, "journal": ""}
+{"id": "cite-recent-SENP7", "pmid": "38972567", "target": "SENP7", "aliases": [], "tier": "recent_pre_cutoff", "year": 2024, "journal": ""}
+{"id": "cite-recent-EZH1", "pmid": "38814056", "target": "EZH1", "aliases": [], "tier": "recent_pre_cutoff", "year": 2024, "journal": ""}
+{"id": "cite-recent-ANO4", "pmid": "38744284", "target": "ANO4", "aliases": ["TMEM16D"], "tier": "recent_pre_cutoff", "year": 2024, "journal": ""}
+{"id": "cite-recent-ZFTRAF1", "pmid": "38641995", "target": "ZFTRAF1", "aliases": ["C14ORF166"], "tier": "recent_pre_cutoff", "year": 2024, "journal": ""}
+{"id": "cite-recent-GTF3C5", "pmid": "38520561", "target": "GTF3C5", "aliases": [], "tier": "recent_pre_cutoff", "year": 2024, "journal": ""}
+{"id": "cite-recent-SNF8", "pmid": "38423010", "target": "SNF8", "aliases": ["VPS22"], "tier": "recent_pre_cutoff", "year": 2024, "journal": ""}
+{"id": "cite-recent-SNUPN", "pmid": "38366623", "target": "SNUPN", "aliases": ["SNURPORTIN-1"], "tier": "recent_pre_cutoff", "year": 2024, "journal": ""}
+{"id": "cite-recent-ZFX", "pmid": "38325380", "target": "ZFX", "aliases": [], "tier": "recent_pre_cutoff", "year": 2024, "journal": ""}
+{"id": "cite-recent-SP9", "pmid": "38288683", "target": "SP9", "aliases": [], "tier": "recent_pre_cutoff", "year": 2024, "journal": ""}
+{"id": "cite-recent-CEP295", "pmid": "38154379", "target": "CEP295", "aliases": ["KIAA1731"], "tier": "recent_pre_cutoff", "year": 2024, "journal": ""}
+{"id": "cite-recent-CAD", "pmid": "37984840", "target": "CAD", "aliases": [], "tier": "recent_pre_cutoff", "year": 2024, "journal": ""}
+{"id": "cite-recent-KIF5B", "pmid": "37934770", "target": "KIF5B", "aliases": [], "tier": "recent_pre_cutoff", "year": 2023, "journal": ""}
+{"id": "cite-recent-NSUN6", "pmid": "37226891", "target": "NSUN6", "aliases": [], "tier": "recent_pre_cutoff", "year": 2023, "journal": ""}
+{"id": "cite-recent-HMGCR", "pmid": "37167966", "target": "HMGCR", "aliases": [], "tier": "recent_pre_cutoff", "year": 2023, "journal": ""}
+{"id": "cite-recent-CNOT9", "pmid": "37092538", "target": "CNOT9", "aliases": ["RQCD1"], "tier": "recent_pre_cutoff", "year": 2023, "journal": ""}
+{"id": "cite-recent-CRIPT", "pmid": "37013901", "target": "CRIPT", "aliases": [], "tier": "recent_pre_cutoff", "year": 2023, "journal": ""}
+{"id": "cite-recent-NAE1", "pmid": "36608681", "target": "NAE1", "aliases": ["APPBP1"], "tier": "recent_pre_cutoff", "year": 2023, "journal": ""}
+{"id": "cite-post-BRSK1", "pmid": "42805187", "target": "BRSK1", "aliases": [], "tier": "post_cutoff", "year": 2026, "journal": "", "epubdate": "2026 Sep 28"}
+{"id": "cite-post-ZNF536", "pmid": "42697193", "target": "ZNF536", "aliases": [], "tier": "post_cutoff", "year": 2026, "journal": "", "epubdate": "2026 Sep 4"}
+{"id": "cite-post-LRP1", "pmid": "42649465", "target": "LRP1", "aliases": ["LRP-1"], "tier": "post_cutoff", "year": 2026, "journal": "", "epubdate": "2026 Aug 26"}
+{"id": "cite-post-CACNB4", "pmid": "42570371", "target": "CACNB4", "aliases": [], "tier": "post_cutoff", "year": 2026, "journal": "", "epubdate": "2026 Aug 5"}
+{"id": "cite-post-CDK20", "pmid": "42409022", "target": "CDK20", "aliases": [], "tier": "post_cutoff", "year": 2026, "journal": "", "epubdate": "2026 Jul 6"}
+{"id": "cite-post-NPTN", "pmid": "42387534", "target": "NPTN", "aliases": ["NEUROPLASTIN"], "tier": "post_cutoff", "year": 2026, "journal": "", "epubdate": "2026 Jul 1"}
+{"id": "cite-post-DNAH12", "pmid": "42321500", "target": "DNAH12", "aliases": [], "tier": "post_cutoff", "year": 2026, "journal": "", "epubdate": "2026 Jun 19"}
+{"id": "cite-post-TMEM63B", "pmid": "42259295", "target": "TMEM63B", "aliases": [], "tier": "post_cutoff", "year": 2026, "journal": "", "epubdate": "2026 Jun 8"}
+{"id": "cite-post-BPNT1", "pmid": "42166360", "target": "BPNT1", "aliases": [], "tier": "post_cutoff", "year": 2026, "journal": "", "epubdate": "2026 Jul 30"}
+{"id": "cite-post-DSCAM", "pmid": "42063257", "target": "DSCAM", "aliases": [], "tier": "post_cutoff", "year": 2026, "journal": "", "epubdate": "2026 Apr 30"}
+{"id": "cite-post-BORCS5", "pmid": "42012897", "target": "BORCS5", "aliases": [], "tier": "post_cutoff", "year": 2026, "journal": "", "epubdate": "2026 Apr 21"}
+{"id": "cite-post-FAT3", "pmid": "41937739", "target": "FAT3", "aliases": [], "tier": "post_cutoff", "year": 2026, "journal": "", "epubdate": "2026 Apr 3"}
+{"id": "cite-post-IL2RA", "pmid": "41758964", "target": "IL2RA", "aliases": ["CD25"], "tier": "post_cutoff", "year": 2026, "journal": "", "epubdate": "2026 May 1"}
+{"id": "cite-post-FLNB", "pmid": "42209213", "target": "FLNB", "aliases": [], "tier": "post_cutoff", "year": 2026, "journal": "", "epubdate": "2026 Aug 26"}
+{"id": "cite-post-IRAK4", "pmid": "42103176", "target": "IRAK4", "aliases": [], "tier": "post_cutoff", "year": 2026, "journal": "", "epubdate": "2026 May 6"}
+{"id": "cite-post-CHCHD4", "pmid": "41981912", "target": "CHCHD4", "aliases": [], "tier": "post_cutoff", "year": 2026, "journal": "", "epubdate": "2026 Apr 14"}
+{"id": "decoy-45998500", "pmid": "45998500", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-49360060", "pmid": "49360060", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-52430815", "pmid": "52430815", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-59960879", "pmid": "59960879", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-52586960", "pmid": "52586960", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-54858183", "pmid": "54858183", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-58428415", "pmid": "58428415", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-59987858", "pmid": "59987858", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-45721960", "pmid": "45721960", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-58833068", "pmid": "58833068", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-47746093", "pmid": "47746093", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-59012372", "pmid": "59012372", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-54083621", "pmid": "54083621", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-54426773", "pmid": "54426773", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-53337510", "pmid": "53337510", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-51056747", "pmid": "51056747", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-57142824", "pmid": "57142824", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-53606110", "pmid": "53606110", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-53190751", "pmid": "53190751", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-58133155", "pmid": "58133155", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-56256410", "pmid": "56256410", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-57028725", "pmid": "57028725", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-56886836", "pmid": "56886836", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-52236009", "pmid": "52236009", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-56600124", "pmid": "56600124", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-56970008", "pmid": "56970008", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-53840186", "pmid": "53840186", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-51400346", "pmid": "51400346", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-48025425", "pmid": "48025425", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
+{"id": "decoy-44042527", "pmid": "44042527", "target": "UNKNOWN", "aliases": [], "tier": "decoy"}
