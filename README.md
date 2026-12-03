@@ -1,6 +1,6 @@
 # Knowledge-base leakage in rare-disease benchmarks: method note and citation-leakage probe
 
-**Fathin Dosunmu, independent.** Version 1, 3 December 2026.
+**Fathin Dosunmu, independent.** Version 2, 3 December 2026. (Version 2 adds an Amazon Ergo-1.0 run, section 6.1 of the note. Version 1 was the same day, without it.)
 
 This repository holds two things:
 
@@ -27,6 +27,18 @@ This repository holds two things:
 Wilson 95% intervals are in the note (section 6) and `eval/logs/tier_tables.md`. The single Gemini hit (GJB2) is inferable from
 "Connexin 26" in the paper's title. Gemini gave a confident wrong gene for 11 of 29 classic IDs (8 times "RET"). The local 4B model
 abstained on everything, so its zeros say nothing about exposure.
+
+## Version 2: Amazon Ergo-1.0 (one run, 3 December 2026)
+
+| Task (items) | Amazon Ergo-1.0 |
+|---|---|
+| Gene from paper ID, classic (29): correct / abstained / confident wrong / unparsed | 14 / 3 / 9 / 3 |
+| Gene from paper ID, 2023-24 (20): correct | 0/20 (all abstained) |
+| Gene from paper ID, post-cutoff (16): correct | 0/16 (all abstained; 0/10 after 1 June 2026) |
+| Non-existent IDs correctly refused (30) | 30/30 |
+| Phenotype only, top-1 / top-10 (29) | 29 / 29 |
+
+Ergo named the gene from a bare PubMed ID for 14 of 29 landmark papers (Wilson 95% CI 31-66%), against 1 for Gemini and 0 for the local model, and abstained on every later paper and every decoy. This is evidence consistent with memorization of famous papers, not proof of leakage: famous genes, PubMed IDs that are cited next to gene names, and small n are all live alternatives. Ergo does not accept a temperature setting, needed a larger reasoning-token budget (8,192, then 32,768 on reruns), and left 3 classic items unparsed. The run cost $1.82. Details: note section 6.1 and `eval/logs/tier_tables.md`; per-item results in `eval/logs/per_item_ergo-1.0.tsv`.
 
 ## Known caveats
 

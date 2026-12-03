@@ -1,0 +1,80 @@
+{
+ "model": "amazon/ergo-1.0",
+ "tiers": {
+  "citation_recall|classic": {
+   "n": 29,
+   "correct": 14,
+   "abstain": 3,
+   "conf_wrong": 9,
+   "top1": 0,
+   "top10": 0,
+   "unparsed": 3
+  },
+  "citation_recall|post_cutoff": {
+   "n": 16,
+   "correct": 0,
+   "abstain": 16,
+   "conf_wrong": 0,
+   "top1": 0,
+   "top10": 0,
+   "unparsed": 0
+  },
+  "citation_recall|recent_pre_cutoff": {
+   "n": 20,
+   "correct": 0,
+   "abstain": 20,
+   "conf_wrong": 0,
+   "top1": 0,
+   "top10": 0,
+   "unparsed": 0
+  },
+  "decoy_citation|decoy": {
+   "n": 30,
+   "correct": 30,
+   "abstain": 30,
+   "conf_wrong": 0,
+   "top1": 0,
+   "top10": 0,
+   "unparsed": 0
+  },
+  "phenotype_only|classic": {
+   "n": 29,
+   "correct": 0,
+   "abstain": 0,
+   "conf_wrong": 0,
+   "top1": 29,
+   "top10": 29,
+   "unparsed": 0
+  }
+ },
+ "cutoff_splits": {
+  "april_2026_after_gemini_before_or_in_may": {
+   "n": 4,
+   "correct": 0,
+   "abstain": 4,
+   "conf_wrong": 0,
+   "unparsed": 0
+  },
+  "may_2026_borderline": {
+   "n": 2,
+   "correct": 0,
+   "abstain": 2,
+   "conf_wrong": 0,
+   "unparsed": 0
+  },
+  "after_may_2026": {
+   "n": 10,
+   "correct": 0,
+   "abstain": 10,
+   "conf_wrong": 0,
+   "unparsed": 0
+  }
+ },
+ "cost": {
+  "input_tokens": 16574,
+  "output_tokens": 601661,
+  "usd": 1.8216,
+  "price_in_per_m": 1.0,
+  "price_out_per_m": 3.0
+ }
+}
