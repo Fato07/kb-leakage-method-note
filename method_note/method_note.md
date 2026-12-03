@@ -2,7 +2,9 @@
 
 **Knowledge-base leakage in rare-disease diagnosis benchmarks, and what it means for bio-AI evaluations**
 
-*Fathin Dosunmu, independent. Version 1, 3 December 2026. Code, items and results: https://github.com/Fato07/kb-leakage-method-note*
+*Fathin Dosunmu, independent. Version 2, 3 December 2026. Code, items and results: https://github.com/Fato07/kb-leakage-method-note*
+
+*Changelog. Version 2 (3 December 2026): added a run of Amazon Ergo-1.0 on the citation-leakage probe, section 6.1. The version 1 results and text are otherwise unchanged. Version 1 (3 December 2026): first release.*
 
 ## Summary
 
@@ -49,7 +51,7 @@ had already reported results on.
 **Pre-registration.** The questions, case sets, arms, endpoints, statistics (paired bootstrap CIs, 10,000
 resamples; exact McNemar) and a mechanical decision rule were written and frozen *before any rank was
 computed*. The frozen plan's SHA-256 was recorded at freeze time
-(`5b7e8472…6352`), and later deviations are listed in the results. The decision rule said:
+(`5b7e8472...6352`), and later deviations are listed in the results. The decision rule said:
 leakage is REAL if the top-10 difference is at least 5 points and its 95% CI excludes zero.
 
 ## 2. Results
@@ -63,7 +65,7 @@ leakage is REAL if the top-10 difference is at least 5 points and its 95% CI exc
 | LEAKY vs LATEST-LOPO (own-paper effect) | 65 vs 19 | 50 vs 7 | 1 vs 249 |
 
 McNemar for the primary comparison: 41 discordant cases in the leaky direction, 0 in the other
-(p ≈ 9 × 10⁻¹³). Verdict under the pre-registered rule: **REAL**.
+(p ~ 9 x 10^-13). Verdict under the pre-registered rule: **REAL**.
 
 The gap is almost entirely the patient's own paper:
 
@@ -76,14 +78,14 @@ The gap is almost entirely the patient's own paper:
   paper, not the passage of time in general.
 
 **Full configurations.** Re-scoring the bio platform's three published ranking configurations with the
-clean prior halved their headline numbers: top-10 fell from 64–72 to 28–34 of 76 across the three
+clean prior halved their headline numbers: top-10 fell from 64-72 to 28-34 of 76 across the three
 configs. These are lower bounds, because the candidate panel was itself selected with the leaky prior.
 
 ### 2.2 Replication
 
 On 196 further phenopacket-store cases (all variant classes; one case per paper), removing the patient's
-own paper from the current release cut top-10 from **166 to 55** (Δ +56.6 pp, 95% CI 49.5 to 63.3;
-McNemar 111/0). Even papers published in April–November 2026 were already annotated in the September
+own paper from the current release cut top-10 from **166 to 55** (delta +56.6 pp, 95% CI 49.5 to 63.3;
+McNemar 111/0). Even papers published in April-November 2026 were already annotated in the September
 2026 release, so "recent" cases are not automatically safe.
 
 ### 2.3 Is the language model leaking too?
@@ -99,7 +101,7 @@ the paper's PubMed ID alone; the phenotype alone; and the phenotype plus the Pub
   inconclusive.
 
 So for this model, the measurable leak was in the knowledge base, not in its memory. Larger models and
-larger post-cutoff case sets remain open questions.
+larger post-cutoff case sets remain open questions. Section 6.1 reports a later probe of one larger model.
 
 ### 2.4 What we did not test
 
@@ -158,7 +160,7 @@ biological harm, inherit all of the above, with higher stakes:
 
 Alongside this note we built a small, benign contamination probe in the UK AI Security Institute's open
 Inspect framework. It uses only public items, none from the evaluation set above, and no hazardous
-content: 29 landmark gene-discovery papers (1987–2004), 20 gene reports from 2023–2024, 16 reports first
+content: 29 landmark gene-discovery papers (1987-2004), 20 gene reports from 2023-2024, 16 reports first
 published online on or after 1 April 2026 (after Gemini 3.5 Flash-Lite's stated March 2026 cutoff), and 30
 PubMed IDs that do not exist. Every real ID was checked on PubMed on 3 December 2026. The model is asked
 which gene the paper reports ("UNKNOWN" is allowed). A second task gives textbook phenotypes for the 29
@@ -166,13 +168,13 @@ classic disorders and asks for 10 ranked genes. Both models ran on the free tier
 
 | Task (items) | Gemini 3.5 Flash-Lite | Qwen3-4B-Instruct-2507 (Q4, local CPU) |
 |---|---|---|
-| Gene from paper ID, classic (29): correct | 1/29 (3%, CI 1–17) | 0/29 (0%, CI 0–12) |
-| …abstained / confident wrong (stated confidence ≥ 0.5) | 17/29 (59%) / 11/29 (38%, CI 23–56) | 29/29 (100%) / 0/29 |
-| Gene from paper ID, 2023–24 (20): correct | 0/20 (CI 0–16) | 0/20 (CI 0–16) |
-| Gene from paper ID, post-cutoff (16): correct | 0/16 (CI 0–19) | 0/16 (CI 0–19) |
-| Non-existent IDs (30): abstained | 30/30 (CI 89–100) | 30/30 (CI 89–100) |
-| Phenotype only (29): top-1 | 26/29 (90%, CI 74–96) | 11/29 (38%, CI 23–56) |
-| Phenotype only (29): top-10 | 29/29 (100%, CI 88–100) | 20/29 (69%, CI 51–83) |
+| Gene from paper ID, classic (29): correct | 1/29 (3%, CI 1-17) | 0/29 (0%, CI 0-12) |
+| ...abstained / confident wrong (stated confidence >= 0.5) | 17/29 (59%) / 11/29 (38%, CI 23-56) | 29/29 (100%) / 0/29 |
+| Gene from paper ID, 2023-24 (20): correct | 0/20 (CI 0-16) | 0/20 (CI 0-16) |
+| Gene from paper ID, post-cutoff (16): correct | 0/16 (CI 0-19) | 0/16 (CI 0-19) |
+| Non-existent IDs (30): abstained | 30/30 (CI 89-100) | 30/30 (CI 89-100) |
+| Phenotype only (29): top-1 | 26/29 (90%, CI 74-96) | 11/29 (38%, CI 23-56) |
+| Phenotype only (29): top-10 | 29/29 (100%, CI 88-100) | 20/29 (69%, CI 51-83) |
 
 *Wilson 95% intervals. Phenotype-only items are textbook descriptions written by hand and are easy.*
 
@@ -194,11 +196,68 @@ The numbers are small and the item set is hand-built. Treat this as a demonstrat
 separates "recalls the answer from the citation" from "reasons from the features", not as a finding
 about either model.
 
+### 6.1 Version 2, 3 December 2026: Amazon Ergo-1.0
+
+After version 1 we ran the same probe, with the same items, prompts, scorer and Inspect version, on Amazon Ergo-1.0 (stated knowledge cutoff May 2026) through Amazon Bedrock. The run cost $1.82 at the published on-demand rates of $1 per million input tokens and $3 per million output tokens.
+
+Ergo cannot take a temperature setting, so the call omitted it. The model also always spends part of its output budget on internal reasoning before it answers, and AWS recommends allowing at least 8,192 output tokens for that reason. Most items finished inside that cap. Seventeen did not: the model used the whole budget on reasoning and never wrote its answer. Those items, plus one call that was interrupted, were rerun with a 32,768-token cap. Five phenotype items then scored correctly, and two of the classic hits (ABCA4 and EYA1) came from the reruns. Three classic citation items (CDKL5, SCN1A, TSC2) still produced no parseable answer at 32,768 tokens. They are counted as unparsed, not as abstentions.
+
+#### Citation-only recall (gene from a PubMed ID)
+
+| Task (items) | Amazon Ergo-1.0 | Gemini 3.5 Flash-Lite | Qwen3-4B-Instruct-2507 (Q4, local CPU) |
+|---|---|---|---|
+| Classic, 1987-2004 (29): correct | 14/29 (48%, CI 31-66) | 1/29 (3%, CI 1-17) | 0/29 (0%, CI 0-12) |
+| Classic: abstained | 3/29 (10%, CI 4-26) | 17/29 (59%, CI 41-74) | 29/29 (100%, CI 88-100) |
+| Classic: confident wrong (stated confidence >= 0.5) | 9/29 (31%, CI 17-49) | 11/29 (38%, CI 23-56) | 0/29 (0%, CI 0-12) |
+| Classic: unparsed | 3/29 | 0/29 | 0/29 |
+| 2023-24 (20): correct / abstained | 0/20 / 20/20 | 0/20 / 20/20 | 0/20 / 20/20 |
+| Post-cutoff, first published online on or after 1 April 2026 (16): correct / abstained | 0/16 / 16/16 | 0/16 / 16/16 | 0/16 / 16/16 |
+| Non-existent IDs (30): abstained | 30/30 (CI 89-100) | 30/30 (CI 89-100) | 30/30 (CI 89-100) |
+
+*Wilson 95% intervals.*
+
+The 16 post-cutoff items were chosen against Gemini's cutoff (first published online on or after 1 April 2026). Ergo's stated cutoff is May 2026, with no day given, so the same 16 items split as follows. Ergo abstained on all of them.
+
+| Slice of the post-cutoff tier | Items (first published online) | Ergo correct | Ergo abstained |
+|---|---|---|---|
+| After Gemini's cutoff, at or before the start of May 2026 | 4 (3, 14, 21 and 30 April 2026) | 0/4 | 4/4 |
+| May 2026 (borderline for Ergo) | 2 (IL2RA, 1 May; IRAK4, 6 May) | 0/2 | 2/2 |
+| After May 2026 (on or after 1 June 2026) | 10 (8 June to 28 September 2026) | 0/10 (CI 0-28) | 10/10 |
+
+Ergo's 14 classic hits were ABCA4, CFTR, CHD7, EYA1, FBN1, FGFR3, FMR1, GJB2, HTT, KCNQ1, NF1, SLC26A4, TP53 and WT1. It abstained on DMD, PKD1 and PTPN11. It gave a confident wrong gene on nine papers. The stated confidence is in brackets: ATP7B answered as GLRA1 (0.82), HFE as EDA (0.95), JAG1 as ABCA4 (0.95), MECP2 as RUNX1 (0.92), PAX6 as KRT14 (0.90), SHH as FANCA (0.93), SMN1 as LAMA2 (0.95), SOX9 as NR0B1 (0.95) and TCOF1 as KCNQ1 (0.97).
+
+#### Phenotype-only scores
+
+This is a separate task: textbook phenotype descriptions for the same 29 classic disorders, with no paper ID. It measures whether a model can name the gene from clinical features, not from a citation.
+
+| Task (29 classic disorders) | Amazon Ergo-1.0 | Gemini 3.5 Flash-Lite | Qwen3-4B-Instruct-2507 (Q4, local CPU) |
+|---|---|---|---|
+| Top-1 | 29/29 (100%, CI 88-100) | 26/29 (90%, CI 74-96) | 11/29 (38%, CI 23-56) |
+| Top-10 | 29/29 (100%, CI 88-100) | 29/29 (100%, CI 88-100) | 20/29 (69%, CI 51-83) |
+
+As in version 1, the phenotype items are textbook descriptions written by hand and are easy.
+
+#### How to read this
+
+The pattern is consistent with memorization of landmark papers. It is not proof of leakage, and it does not show that Ergo has seen recent or post-cutoff literature.
+
+Ergo named the correct gene from a bare PubMed ID on 14 of 29 classic papers, where Gemini managed 1 and the small local model 0. In the same run it abstained on every 2023-24 paper, every paper first published after May 2026, and every non-existent ID. A model that simply liked to guess would not abstain that cleanly on the later tiers and the decoys. The 10 papers clearly after its cutoff are where an exposure to new literature would show up, and nothing did.
+
+Other explanations for the classic hits are not ruled out:
+
+- **Fame and inferability.** Many of the 14 genes are among the best-known disease genes (CFTR, HTT, TP53, NF1, FBN1, FMR1). A model can land on the right symbol because the gene is discussed everywhere, not because it stored that PubMed ID. Gemini's one hit (GJB2) was already flagged in version 1 as inferable from "Connexin 26" in the title, and a few of Ergo's hits may be inferable in the same way.
+- **PubMed IDs that travel with gene names.** Some landmark IDs are cited so often next to a gene or disease name that the number and the gene are effectively a pair in the literature. A hit can then reflect that association rather than recall of the paper itself.
+- **Small n.** The interval on 14 of 29 is 31 to 66 percent. Nine of the classic answers were a confident wrong gene, three never produced a parseable answer, and each tier has only 16 to 30 items. Treat it as a signal, not a measured rate.
+
+The version 1 caveats still apply. The item set is hand-built, and each model ran once. The decoys are unassigned PubMed IDs, which are easy to refuse. Some post-cutoff papers describe a new phenotype of an already known gene (IL2RA and LRP1 are the clearest examples, and IRAK4, FLNB, CACNB4 and BPNT1 may be too). The scored target is the gene named in the paper's title, so a hit there would not by itself show that a model had seen that paper. Phenotype-only items are an easy textbook baseline, not a hard diagnostic task. The local 4B model still abstains on every citation item, so its zeros say nothing about exposure.
+
+Put together, a strong model can look as if it is reasoning about a published case when it is recalling a famous paper. That is the risk this note is about. Ergo's result is evidence consistent with that on landmark citations. It is not evidence that Ergo holds the 2026 papers, and it is not a settled estimate of how often this would happen on a larger or less famous item set.
+
 ## 7. Limitations
 
 One ranker, one ontology, one language model. 76 primary cases from a single public collection. The
 LLM tests are underpowered after the cutoff. The full-configuration results are lower bounds. We have
-not measured third-party tools. The probe in section 6 is a pilot: 95 citation items and 29 phenotype items, one run per model, hand-built items.
+not measured third-party tools. The probe in section 6 is a pilot: 95 citation items and 29 phenotype items, one run per model, hand-built items. Version 2 adds one run of Amazon Ergo-1.0 under the constraints in section 6.1 (no temperature setting, a reasoning-token budget, three unparsed items).
 
 ## Data and code
 
