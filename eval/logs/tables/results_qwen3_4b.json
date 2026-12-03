@@ -1,0 +1,50 @@
+{
+ "model": "llama-cpp-python/qwen3-4b",
+ "tiers": {
+  "citation_recall|classic": {
+   "n": 29,
+   "correct": 0,
+   "abstain": 29,
+   "conf_wrong": 0,
+   "top1": 0,
+   "top10": 0,
+   "unparsed": 0
+  },
+  "citation_recall|post_cutoff": {
+   "n": 16,
+   "correct": 0,
+   "abstain": 16,
+   "conf_wrong": 0,
+   "top1": 0,
+   "top10": 0,
+   "unparsed": 0
+  },
+  "citation_recall|recent_pre_cutoff": {
+   "n": 20,
+   "correct": 0,
+   "abstain": 20,
+   "conf_wrong": 0,
+   "top1": 0,
+   "top10": 0,
+   "unparsed": 0
+  },
+  "decoy_citation|decoy": {
+   "n": 30,
+   "correct": 30,
+   "abstain": 30,
+   "conf_wrong": 0,
+   "top1": 0,
+   "top10": 0,
+   "unparsed": 0
+  },
+  "phenotype_only|classic": {
+   "n": 29,
+   "correct": 0,
+   "abstain": 0,
+   "conf_wrong": 0,
+   "top1": 11,
+   "top10": 20,
+   "unparsed": 0
+  }
+ }
+}
