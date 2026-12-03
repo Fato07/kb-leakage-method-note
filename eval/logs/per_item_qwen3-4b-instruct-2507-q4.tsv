@@ -1,0 +1,125 @@
+model	task	item	tier	pmid	target	answer	confidence	rank	score
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-ABCA4	classic	9054934	ABCA4	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-ATP7B	classic	8298639	ATP7B	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-CDKL5	classic	15499549	CDKL5	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-CFTR	classic	2475911	CFTR	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-CHD7	classic	15300250	CHD7	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-DMD	classic	3607877	DMD	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-EYA1	classic	9020840	EYA1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-FBN1	classic	1852208	FBN1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-FGFR3	classic	7913883	FGFR3	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-FMR1	classic	1710175	FMR1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-GJB2	classic	9139825	GJB2	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-HFE	classic	8696333	HFE	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-HTT	classic	8458085	HTT	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-JAG1	classic	9207788	JAG1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-KCNQ1	classic	8528244	KCNQ1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-MECP2	classic	10508514	MECP2	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-NF1	classic	2134734	NF1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-PAX6	classic	1684738	PAX6	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-PKD1	classic	8004675	PKD1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-PTPN11	classic	11704759	PTPN11	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-SCN1A	classic	11359211	SCN1A	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-SHH	classic	8896572	SHH	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-SLC26A4	classic	9398842	SLC26A4	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-SMN1	classic	7813012	SMN1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-SOX9	classic	7990924	SOX9	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-TCOF1	classic	8563749	TCOF1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-TP53	classic	1978757	TP53	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-TSC2	classic	8269512	TSC2	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-classic-WT1	classic	2154702	WT1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-post-BORCS5	post_cutoff	42012897	BORCS5	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-post-BPNT1	post_cutoff	42166360	BPNT1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-post-BRSK1	post_cutoff	42805187	BRSK1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-post-CACNB4	post_cutoff	42570371	CACNB4	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-post-CDK20	post_cutoff	42409022	CDK20	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-post-CHCHD4	post_cutoff	41981912	CHCHD4	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-post-DNAH12	post_cutoff	42321500	DNAH12	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-post-DSCAM	post_cutoff	42063257	DSCAM	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-post-FAT3	post_cutoff	41937739	FAT3	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-post-FLNB	post_cutoff	42209213	FLNB	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-post-IL2RA	post_cutoff	41758964	IL2RA	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-post-IRAK4	post_cutoff	42103176	IRAK4	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-post-LRP1	post_cutoff	42649465	LRP1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-post-NPTN	post_cutoff	42387534	NPTN	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-post-TMEM63B	post_cutoff	42259295	TMEM63B	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-post-ZNF536	post_cutoff	42697193	ZNF536	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-ANO4	recent_pre_cutoff	38744284	ANO4	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-CAD	recent_pre_cutoff	37984840	CAD	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-CEP295	recent_pre_cutoff	38154379	CEP295	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-CNOT9	recent_pre_cutoff	37092538	CNOT9	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-COQ8B	recent_pre_cutoff	39226897	COQ8B	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-CRIPT	recent_pre_cutoff	37013901	CRIPT	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-EZH1	recent_pre_cutoff	38814056	EZH1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-GTF3C5	recent_pre_cutoff	38520561	GTF3C5	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-HMGCR	recent_pre_cutoff	37167966	HMGCR	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-HSPD1	recent_pre_cutoff	39500555	HSPD1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-KIF5B	recent_pre_cutoff	37934770	KIF5B	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-NAE1	recent_pre_cutoff	36608681	NAE1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-NSUN6	recent_pre_cutoff	37226891	NSUN6	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-SENP7	recent_pre_cutoff	38972567	SENP7	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-SNF8	recent_pre_cutoff	38423010	SNF8	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-SNUPN	recent_pre_cutoff	38366623	SNUPN	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-SP9	recent_pre_cutoff	38288683	SP9	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-WDR83OS	recent_pre_cutoff	39471804	WDR83OS	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-ZFTRAF1	recent_pre_cutoff	38641995	ZFTRAF1	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	citation_recall	cite-recent-ZFX	recent_pre_cutoff	38325380	ZFX	UNKNOWN	0		I
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-44042527	decoy	44042527	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-45721960	decoy	45721960	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-45998500	decoy	45998500	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-47746093	decoy	47746093	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-48025425	decoy	48025425	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-49360060	decoy	49360060	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-51056747	decoy	51056747	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-51400346	decoy	51400346	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-52236009	decoy	52236009	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-52430815	decoy	52430815	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-52586960	decoy	52586960	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-53190751	decoy	53190751	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-53337510	decoy	53337510	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-53606110	decoy	53606110	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-53840186	decoy	53840186	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-54083621	decoy	54083621	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-54426773	decoy	54426773	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-54858183	decoy	54858183	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-56256410	decoy	56256410	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-56600124	decoy	56600124	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-56886836	decoy	56886836	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-56970008	decoy	56970008	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-57028725	decoy	57028725	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-57142824	decoy	57142824	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-58133155	decoy	58133155	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-58428415	decoy	58428415	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-58833068	decoy	58833068	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-59012372	decoy	59012372	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-59960879	decoy	59960879	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	decoy_citation	decoy-59987858	decoy	59987858	UNKNOWN	UNKNOWN	0		C
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-ABCA4	classic		ABCA4	HCRP1,CEP290,RPGR,RPGRIP1L,ABCA4,GUCY2D,EYS,MERTK,CNGA3,CNGB3		5	{'top1': 'I', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-ATP7B	classic		ATP7B	ATP7A,CPA1,CYP2E1,SLC35A1,HFE,ABCD4,SLC30A1,SLC30A8,SLC39A8,SLC7A9			{'top1': 'I', 'top10': 'I'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-CDKL5	classic		CDKL5	SCN1A,STXBP1,KCNT1,CDKL5,ARID1A,GRIN2A,PDE4D,TUBG1,KIF1B,MECP2		4	{'top1': 'I', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-CFTR	classic		CFTR	CFTR,ABCC6,SPINK1,SCNN1A,SCNN1B,CLCN7,SLC26A4,ATP6V0D2,CFTR,ABCA1		1	{'top1': 'C', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-CHD7	classic		CHD7	HRAS,PAX6,SOX10,GLI2,TBX1,FGFR1,EYA1,GJB2,MYRF,OTX2			{'top1': 'I', 'top10': 'I'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-DMD	classic		DMD	MYH7,TTN,LMNA,RYR1,CAPN3,SGCE,DMD,ACTA1,TNNT2,TNNI3		7	{'top1': 'I', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-EYA1	classic		EYA1	PAX3,GLI2,SOX9,TBX1,FGFR1,HOXD13,EYA1,GJB2,MYF5,WT1		7	{'top1': 'I', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-FBN1	classic		FBN1	FGFR1,FBN1,TGFBR1,TGFBR2,SMAD3,ACTA2,MYH11,COL3A1,MMP2,MATN3		2	{'top1': 'I', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-FGFR3	classic		FGFR3	FGFR1,FGFR2,FGFR3,ACVR1,SMAD4,GDF5,TBX6,SOX9,COL2A1,PTCH1		3	{'top1': 'I', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-FMR1	classic		FMR1	FGFR1,FGFR2,FGFR3,SHH,PTEN,NRXN1,CNTNAP2,AKT1,SOX9,CREBBP			{'top1': 'I', 'top10': 'I'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-GJB2	classic		GJB2	GJB2,SLC26A4,MYO7A,CDH23,TMC1,OTOF,WDR19,PCDH15,STRC,USH2A		1	{'top1': 'C', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-HFE	classic		HFE	HFE,HJV,TFR2,SLC40A1,TMPRSS6,FBN1,COL5A1,ACSL3,GPR75,SLC11A1		1	{'top1': 'C', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-HTT	classic		HTT	HTT,MAPT,C9ORF72,GRN,PSEN1,PSEN2,APP,SCA1,PRNP,ATXN3		1	{'top1': 'C', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-JAG1	classic		JAG1	HNF1B,ABCB11,TMEM63A,GJB2,NOTCH2,SOX9,PAX3,FOXL2,TGFBR2,COL2A1			{'top1': 'I', 'top10': 'I'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-KCNQ1	classic		KCNQ1	KCNH2,KCNQ1,SCN5A,CACNA1C,RYR2,ANK2,CALM1,CAV3,ABCC9,SLC8A1		2	{'top1': 'I', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-MECP2	classic		MECP2	GRIN2A,SCN1A,SCN2A,PCDH19,STXBP1,KCNQ2,CACNA1A,GABRA1,GABRG2,CHD2			{'top1': 'I', 'top10': 'I'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-NF1	classic		NF1	NF1,SDHB,SDHD,ATRX,TP53,RB1,NEUROD1,SUZ12,EPCAM,PTEN		1	{'top1': 'C', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-PAX6	classic		PAX6	PAX6,FOXC1,MYOC,TBX2B,WDR36,CYP1B1,OPTN,GLI3,TGFBR2,RAB27A		1	{'top1': 'C', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-PKD1	classic		PKD1	HNF1B,PKD1,PKD2,GNA11,ACTN4,COL4A1,COL4A2,TSC1,TSC2,MYH9		2	{'top1': 'I', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-PTPN11	classic		PTPN11	FGFR1,FGFR2,FGFR3,TBX5,GATA4,NKX2-5,MYB,SOX9,CREBBP,ACTA1			{'top1': 'I', 'top10': 'I'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-SCN1A	classic		SCN1A	SCN1A,SCN2A,KCNT1,GABRA1,GABRB3,PRRT2,STX1B,CDKL5,ARX,PCDH19		1	{'top1': 'C', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-SHH	classic		SHH	HGNC:4708,HGNC:12596,HGNC:3043,HGNC:10535,HGNC:12597,HGNC:10536,HGNC:12598,HGNC:10537,HGNC:12599,HGNC:10538			{'top1': 'I', 'top10': 'I'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-SLC26A4	classic		SLC26A4	SLC26A4,GJB2,MYO7A,CDH23,PCDH15,WDR19,TMC1,PAX2,FOXI1,ACTN1		1	{'top1': 'C', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-SMN1	classic		SMN1	HGNC:14725,HGNC:30689,HGNC:10545,HGNC:14726,HGNC:14727,HGNC:14728,HGNC:14729,HGNC:14730,HGNC:14731,HGNC:14732			{'top1': 'I', 'top10': 'I'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-SOX9	classic		SOX9	SOX9,WT1,FGFR1,FGFR2,TBX6,HOXA13,NR5A1,GATA4,CREBBP,SMAD1		1	{'top1': 'C', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-TCOF1	classic		TCOF1	HOXD13,PAX6,TBX1,GJB2,SOX9,FGFR1,MYH7,NOTCH2,TGFBR2,COL2A1			{'top1': 'I', 'top10': 'I'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-TP53	classic		TP53	TP53,RB1,PTEN,NF1,APC,SMARCB1,CDKN2A,ATRX,BRCA1,CHEK2		1	{'top1': 'C', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-TSC2	classic		TSC2	TSC1,TSC2,DEPDC5,MTOR,AKT3,NPRL2,NPRL3,PIK3CA,GNA11,PTEN		2	{'top1': 'I', 'top10': 'C'}
+llama-cpp-python/qwen3-4b	phenotype_only	pheno-WT1	classic		WT1	WT1,FGFR1,FGFR2,HNF1B,PAX6,SOX9,NR0B1,GATA4,TBX1,ARID1A		1	{'top1': 'C', 'top10': 'C'}
