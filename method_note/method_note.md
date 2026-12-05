@@ -4,7 +4,7 @@
 
 *Fathin Dosunmu, independent. Version 2, 3 December 2026, updated 5 December 2026. Code, items and results: https://github.com/Fato07/kb-leakage-method-note*
 
-*Changelog. Update (5 December 2026): added a ProteinGym wild-type overlap check (section headed Update, 5 Dec 2026). Version 2 results and text are otherwise unchanged. Version 2 (3 December 2026): added a run of Amazon Ergo-1.0 on the citation-leakage probe, section 6.1. The version 1 results and text are otherwise unchanged. Version 1 (3 December 2026): first release.*
+*Changelog. Update (5 December 2026): added a ProteinGym wild-type overlap check (section headed Update, 5 Dec 2026) and a variant-level overlap check (section headed Update, 5 Dec 2026 (variant level)). Version 2 results and text are otherwise unchanged. Version 2 (3 December 2026): added a run of Amazon Ergo-1.0 on the citation-leakage probe, section 6.1. The version 1 results and text are otherwise unchanged. Version 1 (3 December 2026): first release.*
 
 ## Summary
 
@@ -278,8 +278,18 @@ The pre-registered decision rule required a high-versus-low overlap contrast of 
 
 We do not read this as proof that leakage is absent. Almost every wild type is already near-identical to something in the training set, so there is no truly unseen group to compare with. The test is at wild-type level only: it does not ask whether a mutant residue appears in a close relative at that position. There is no nearest-homolog baseline. The search was run by the same person as the earlier MMseqs2 pass, so it is an engine cross-check, not an independent re-run. The next step is the variant-level check.
 
+## Update, 5 Dec 2026 (variant level)
+
+We then tested the question the wild-type check could not answer: whether ESM-2 predicts a mutation better when that exact mutant amino acid already appears at the aligned position in a close training-set relative. We aligned all 217 ProteinGym wild types to a public re-derivation of the full ESM-2 pretraining pool (about 187 million sequences, all 512 shards) and checked about 696,000 single-substitution variants.
+
+The primary result is null. Against the mean of EVE and GEMME, ESM-2's accuracy advantage on exposed versus unexposed variants was +0.0014 rank-error units (95% CI -0.0029 to +0.0056), far below the pre-registered bar of 0.02. There is no detectable variant-level inflation.
+
+A small effect appears only at the strictest 90% identity threshold against EVE and GEMME (+0.0246, 95% CI +0.0182 to +0.0313). It flips sign against the Site-Independent baseline (-0.0080), and a decoy-residue placebo is null, so the pre-registered decision rule is not met.
+
+A plain homolog-copy predictor matches ESM-2 at looser identity thresholds, which points to well-studied proteins being easier, not to score memorization. The re-derivation pool is not Meta's exact training set, so exposure is a lower bound. The test is observational, and the MSA baselines also learn from homologs.
+
 ## Data and code
 
 Case data come from the public phenopacket-store collection and public HPO releases. Per-case data is
 private; available on request for verification. The probe's items and code use public sources only.
-The 5 December 2026 update uses public ProteinGym per-assay scores and a public re-derivation of the ESM-2 pretraining set.
+The 5 December 2026 updates use public ProteinGym per-assay and per-variant scores and a public re-derivation of the ESM-2 pretraining set.
