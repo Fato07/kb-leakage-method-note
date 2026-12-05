@@ -2,9 +2,9 @@
 
 **Knowledge-base leakage in rare-disease diagnosis benchmarks, and what it means for bio-AI evaluations**
 
-*Fathin Dosunmu, independent. Version 2, 3 December 2026. Code, items and results: https://github.com/Fato07/kb-leakage-method-note*
+*Fathin Dosunmu, independent. Version 2, 3 December 2026, updated 5 December 2026. Code, items and results: https://github.com/Fato07/kb-leakage-method-note*
 
-*Changelog. Version 2 (3 December 2026): added a run of Amazon Ergo-1.0 on the citation-leakage probe, section 6.1. The version 1 results and text are otherwise unchanged. Version 1 (3 December 2026): first release.*
+*Changelog. Update (5 December 2026): added a ProteinGym wild-type overlap check (section headed Update, 5 Dec 2026). Version 2 results and text are otherwise unchanged. Version 2 (3 December 2026): added a run of Amazon Ergo-1.0 on the citation-leakage probe, section 6.1. The version 1 results and text are otherwise unchanged. Version 1 (3 December 2026): first release.*
 
 ## Summary
 
@@ -259,7 +259,27 @@ One ranker, one ontology, one language model. 76 primary cases from a single pub
 LLM tests are underpowered after the cutoff. The full-configuration results are lower bounds. We have
 not measured third-party tools. The probe in section 6 is a pilot: 95 citation items and 29 phenotype items, one run per model, hand-built items. Version 2 adds one run of Amazon Ergo-1.0 under the constraints in section 6.1 (no temperature setting, a reasoning-token budget, three unparsed items).
 
+
+## Update, 5 Dec 2026
+
+This update applies the same leakage question to a different setting: whether published ProteinGym scores for protein language models are inflated when the assay's wild-type sequence has a close relative in the model's training data. The check uses only public scores and public sequence data. No new sequences were generated or scored.
+
+We searched a public re-derivation of ESM-2's pretraining set with DIAMOND (blastp, sensitive mode, E-value at most 1e-3, subject coverage at least 80%). All 217 ProteinGym wild-type sequences have a qualifying hit, and 214 of 217 have one at 70% identity or higher, even though only about 46% of the pool was searched. Best identities can therefore only be underestimates.
+
+We then asked whether assays with closer matches score higher. The outcomes were the public per-assay Spearman correlations for ESM2-650M, and the gap between ESM2-650M and MSA-only baselines (the mean of EVE and GEMME). We used partial Spearman correlation, controlling for family depth (log MSA Neff/L), protein length, taxon and assay type. Intervals come from 2,000 bootstrap draws that resample 30% identity wild-type clusters, so near-duplicate proteins are not treated as independent. The pre-registered low-overlap bin (below 30% identity, or no hit) was empty, so the contrast below uses 99% or higher versus below 95%.
+
+| Test | Estimate (95% CI) |
+|---|---|
+| Partial correlation, best identity vs ESM2-650M score | +0.04 (-0.11 to +0.20) |
+| Same, for the gap vs the MSA-only mean of EVE and GEMME | +0.01 (-0.13 to +0.18) |
+| Contrast, identity 99% or higher vs below 95% (131 vs 33 assays), ESM2-650M | +0.05 (-0.02 to +0.13) |
+
+The pre-registered decision rule required a high-versus-low overlap contrast of at least 0.10 with the interval excluding zero. That rule was not met. The gap between ESM-2 and the MSA-only baselines did not grow with overlap. A weak raw trend also appeared for models that do not memorize sequences in the same way, which points to well-studied proteins being easier, not to leakage.
+
+We do not read this as proof that leakage is absent. Almost every wild type is already near-identical to something in the training set, so there is no truly unseen group to compare with. The test is at wild-type level only: it does not ask whether a mutant residue appears in a close relative at that position. There is no nearest-homolog baseline. The search was run by the same person as the earlier MMseqs2 pass, so it is an engine cross-check, not an independent re-run. The next step is the variant-level check.
+
 ## Data and code
 
 Case data come from the public phenopacket-store collection and public HPO releases. Per-case data is
 private; available on request for verification. The probe's items and code use public sources only.
+The 5 December 2026 update uses public ProteinGym per-assay scores and a public re-derivation of the ESM-2 pretraining set.
