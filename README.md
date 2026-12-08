@@ -61,8 +61,8 @@ Case data behind the 76- and 196-case results come from the public phenopacket-s
 
 ## Licence
 
-**All rights reserved pending licence.** No licence file is included yet; do not assume permission to reuse or redistribute.
-Reading, running the code for evaluation, and citing the note are welcome. Contact the author for reuse.
+This project is licensed under the [MIT License](LICENSE).
+Reading, running the code for evaluation, and citing the note are welcome.
 
 ## Reproduce
 
